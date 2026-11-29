@@ -1,0 +1,27 @@
+[
+  {
+    "description": "",
+    "devtoolsFrontendUrl": "/devtools/inspector.html?ws=127.0.0.1:9222/devtools/page/AAAA1111",
+    "id": "AAAA1111",
+    "title": "BATS:AAPL Chart Bild und Kurs - TradingView",
+    "type": "page",
+    "url": "https://de.tradingview.com/chart/abcdefgh/",
+    "webSocketDebuggerUrl": "ws://127.0.0.1:9222/devtools/page/AAAA1111"
+  },
+  {
+    "description": "",
+    "id": "BBBB2222",
+    "title": "Neuer Tab",
+    "type": "page",
+    "url": "chrome://newtab/",
+    "webSocketDebuggerUrl": "ws://127.0.0.1:9222/devtools/page/BBBB2222"
+  },
+  {
+    "description": "",
+    "id": "CCCC3333",
+    "title": "Service Worker",
+    "type": "service_worker",
+    "url": "https://de.tradingview.com/sw.js",
+    "webSocketDebuggerUrl": "ws://127.0.0.1:9222/devtools/worker/CCCC3333"
+  }
+]

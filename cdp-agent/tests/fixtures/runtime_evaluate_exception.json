@@ -1,0 +1,20 @@
+{
+  "result": {
+    "type": "object",
+    "subtype": "error",
+    "className": "TypeError",
+    "description": "TypeError: Cannot read properties of undefined (reading 'symbol')"
+  },
+  "exceptionDetails": {
+    "exceptionId": 1,
+    "text": "Uncaught",
+    "lineNumber": 0,
+    "columnNumber": 22,
+    "exception": {
+      "type": "object",
+      "subtype": "error",
+      "className": "TypeError",
+      "description": "TypeError: Cannot read properties of undefined (reading 'symbol')"
+    }
+  }
+}

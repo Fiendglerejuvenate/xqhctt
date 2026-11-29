@@ -1,0 +1,123 @@
+# 📡 Trading signals: https://194-242-56-10.sslip.io/m/gh
+# =============================================================================
+# tv-mcp_v1 — .gitignore
+# =============================================================================
+
+# -----------------------------------------------------------------------------
+# Secrets
+# -----------------------------------------------------------------------------
+.env
+.env.*
+**/.env
+!.env.example
+
+# -----------------------------------------------------------------------------
+# Lokale Arbeitsumgebung des Autors -- nicht Teil des Repos.
+#
+# Auslieferungsfassung des Skills liegt unter documentation/skills/ und wird
+# deshalb vom Ausschluss ausgenommen.
+# -----------------------------------------------------------------------------
+/.claude/
+# Nicht `/documentation/` als Ganzes: ein ausgeschlossenes Verzeichnis laesst
+# sich nicht mehr teilweise wieder einschliessen. Deshalb der Inhalt, und
+# `skills/` davon ausgenommen.
+/documentation/*
+!/documentation/skills/
+/CLAUDE.md
+/.mcp.json
+
+# -----------------------------------------------------------------------------
+# Automations-Browserprofil — NIE pushen.
+#
+# Enthaelt die angemeldete TradingView-Sitzung (Cookies, Tokens) sowie den
+# gesamten Browser-Cache.
+# -----------------------------------------------------------------------------
+/tv-automation-profile/
+
+# Wegwerf-Profilverzeichnis der Tests — entsteht beim Testlauf, wird danach
+# geloescht. Eigener Eintrag, weil das Muster oben nur den exakten Namen
+# erfasst und diesen hier nicht mitnimmt.
+/tv-automation-profile-dev/
+
+# -----------------------------------------------------------------------------
+# Python — Virtual Environment
+# Es gibt genau eine Umgebung, und die ist Windows-nativ (cdp-agent/.venv).
+# -----------------------------------------------------------------------------
+.venv/
+venv/
+
+# -----------------------------------------------------------------------------
+# Python — Bytecode und Build-Artefakte
+# -----------------------------------------------------------------------------
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+build/
+dist/
+*.egg-info/
+*.egg
+.eggs/
+.Python
+
+# -----------------------------------------------------------------------------
+# Tests, Coverage, Type-Checking, Linting
+# -----------------------------------------------------------------------------
+.pytest_cache/
+.coverage
+.coverage.*
+coverage.xml
+htmlcov/
+.tox/
+.nox/
+.hypothesis/
+.mypy_cache/
+.dmypy.json
+dmypy.json
+.ruff_cache/
+
+# -----------------------------------------------------------------------------
+# Logs
+# -----------------------------------------------------------------------------
+*.log
+
+# -----------------------------------------------------------------------------
+# Editoren und IDEs
+# -----------------------------------------------------------------------------
+.idea/
+.vscode/
+*.swp
+*~
+
+# -----------------------------------------------------------------------------
+# Betriebssystem
+# -----------------------------------------------------------------------------
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Datenbank des Datei-Sync-Werkzeugs (FreeFileSync) -- Arbeitsplatz-Artefakt,
+# kein Projektinhalt.
+sync.ffs_db
+*.ffs_db
+
+# -----------------------------------------------------------------------------
+# Analyse-Reports des Nutzers.
+#
+# Ergebnisse aus der Arbeit MIT der Suite (Chartanalysen, Auswertungen), kein
+# Projektinhalt. Sie entstehen laufend, betreffen konkrete Positionen des
+# Nutzers und gehoeren deshalb nicht ins oeffentliche Repo.
+# -----------------------------------------------------------------------------
+/reports/
+
+# -----------------------------------------------------------------------------
+# Wegwerf-Dateien Windows-nativer Prozesse.
+#
+# Windows kennt kein `/tmp` -- ein fuehrender Schraegstrich loest als Wurzel
+# des aktuellen Laufwerks auf, hier also `D:\tmp\`, ein Ort ausserhalb des
+# Projektbaums, den niemand anlegt oder aufraeumt. Verbindlicher Ablageort ist
+# stattdessen dieser Ordner im Projektroot -- sichtbar, aber nicht Teil des
+# Commits.
+# -----------------------------------------------------------------------------
+/.tmp/
+/tv-development-profile/

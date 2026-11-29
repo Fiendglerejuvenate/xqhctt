@@ -1,0 +1,10 @@
+[
+  {
+    "description": "",
+    "id": "BBBB2222",
+    "title": "Neuer Tab",
+    "type": "page",
+    "url": "chrome://newtab/",
+    "webSocketDebuggerUrl": "ws://127.0.0.1:9222/devtools/page/BBBB2222"
+  }
+]

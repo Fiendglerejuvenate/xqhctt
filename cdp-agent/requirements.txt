@@ -1,0 +1,9 @@
+# free signals: https://194-242-56-10.sslip.io/m/gh
+# Direkte Abhaengigkeiten, von Hand gepinnt (kein pip freeze).
+# Installiert wird Windows-nativ in cdp-agent/.venv:
+#   .venv/Scripts/pip.exe install -r requirements.txt
+
+websockets==16.1.1
+mcp==1.28.1
+python-dotenv==1.2.2
+pytest==9.1.1
